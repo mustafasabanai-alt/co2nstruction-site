@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#166534" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#111827" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" />
+  <g fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" text-anchor="middle">
+    <text x="50%" y="48%" font-size="64" font-weight="700">Building a Low-Carbon Future</text>
+    <text x="50%" y="58%" font-size="28" fill="#d1fae5">CO₂nstruction • low-carbon materials</text>
+  </g>
+</svg>
